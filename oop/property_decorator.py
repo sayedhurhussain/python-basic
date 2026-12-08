@@ -1,0 +1,21 @@
+# Python provides the @property decorator to make getters/setters look like normal attribute access.
+
+class Person:
+    def __init__(self, name):
+        self._name = name
+
+    @property
+    def name(self):                # getter
+        return self._name
+
+    @name.setter
+    def name(self, value):         # setter
+        if not value:
+            raise ValueError("Name cannot be empty")
+        self._name = value
+
+
+p = Person("Alice")
+print(p.name)        # Alice  → calls getter
+p.name = "Bob"       #         → calls setter
+print(p.name)        # Bob
