@@ -16,6 +16,7 @@ class ElectricCar(Car):
     def __init__(self, name, type):
         super().__init__(type)
         self.name = name
+        super().start()  # Call the start method from the parent class
 
 car1 = ElectricCar("Tesla", "Red")
 print(car1.name)  # Output: Tesla
