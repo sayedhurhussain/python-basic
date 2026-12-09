@@ -11,11 +11,16 @@ class Complex:
         NewImg = self.img + num2.img
         return Complex(newReal, NewImg)
 
+    def __sub__(self, num2):
+        newReal = self.real - num2.real
+        NewImg = self.img - num2.img
+        return Complex(newReal, NewImg)
+
 num1 = Complex(1, 3)
 num1.showNumber()
 
 num2 = Complex(4, 6)
 num2.showNumber()
 
-num3 = num1 + num2
+num3 = num1 - num2
 num3.showNumber()
