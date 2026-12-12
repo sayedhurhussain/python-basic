@@ -1,4 +1,4 @@
-# Import the complete module
+# Method 1: Import the complete module
 
 import math
 
